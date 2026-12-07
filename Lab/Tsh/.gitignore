@@ -1,0 +1,25 @@
+# Executables and objects built by the handout Makefile
+/*.o
+/tsh
+/sdriver
+/runtrace
+/mycat
+/myenv
+/myhup
+/myintp
+/myints
+/myspin1
+/myspin2
+/mysplit
+/mysplitp
+/myterm1
+/myterm2
+/myterm3
+/mytstpp
+/mytstps
+/core
+/core.*
+
+# Optional textbook library, unused by the shell and test programs
+/csapp.c
+/csapp.h

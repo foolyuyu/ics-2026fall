@@ -50,3 +50,7 @@
 /Lab/Data/*.dSYM/
 /Lab/Data/core
 /Lab/Data/core.*
+
+# Original lab downloads
+/Lab/malloclab-handout.tar
+/Lab/tshlab-handout.tar

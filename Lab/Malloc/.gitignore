@@ -1,0 +1,10 @@
+# Local build and crash outputs
+/*.o
+/mdriver
+/core
+/core.*
+
+# Starter examples and their optional support header
+/mm-naive.c
+/mm-textbook.c
+/contracts.h
